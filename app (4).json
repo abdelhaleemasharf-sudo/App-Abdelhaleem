@@ -1,0 +1,11 @@
+{
+  "expo": {
+    "name": "متابع القنوات",
+    "slug": "channel-follower",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "android": { "package": "com.example.channelfollower" },
+    "extra": { "supportsRTL": true, "forcesRTL": true },
+    "plugins": ["expo-notifications", "expo-localization", "expo-background-task"]
+  }
+}
